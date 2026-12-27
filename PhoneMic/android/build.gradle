@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' version '8.5.2' }
+repositories { google(); mavenCentral() }
+android {
+    namespace 'com.example.phonemic'
+    compileSdk 34
+    defaultConfig { applicationId 'com.example.phonemic'; minSdk 23; targetSdk 34; versionCode 1; versionName '1.0' }
+}
